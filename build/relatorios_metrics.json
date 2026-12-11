@@ -1,6 +1,6 @@
 {
-  "gerado_em": "10/12/2026 14:20",
-  "hoje": "2026-12-10",
+  "gerado_em": "11/12/2026 15:43",
+  "hoje": "2026-12-11",
   "periodo_dados": {
     "de": "2026-11-15",
     "ate": "2026-12-01"
@@ -12,6 +12,55 @@
   "ticket_medio_geral": null,
   "periodos": {
     "hoje": {
+      "de": "2026-12-11",
+      "ate": "2026-12-11",
+      "total": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "ads": {
+        "gasto": 0.0,
+        "impr": 0.0,
+        "cliques": 0.0,
+        "pv": 0.0,
+        "ck": 0.0,
+        "vendas": 0,
+        "fat": 0.0,
+        "cpm": null,
+        "ctr": null,
+        "cpc": null,
+        "cpv": null,
+        "cr": null,
+        "cpic": null,
+        "vischk": null,
+        "convchk": null,
+        "convlp": null,
+        "cac": null,
+        "roas": null,
+        "ticket": null
+      },
+      "campanhas": [],
+      "top_anuncios": [],
+      "piores_anuncios": []
+    },
+    "ontem": {
       "de": "2026-12-10",
       "ate": "2026-12-10",
       "total": {
@@ -60,58 +109,9 @@
       "top_anuncios": [],
       "piores_anuncios": []
     },
-    "ontem": {
-      "de": "2026-12-09",
-      "ate": "2026-12-09",
-      "total": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "ads": {
-        "gasto": 0.0,
-        "impr": 0.0,
-        "cliques": 0.0,
-        "pv": 0.0,
-        "ck": 0.0,
-        "vendas": 0,
-        "fat": 0.0,
-        "cpm": null,
-        "ctr": null,
-        "cpc": null,
-        "cpv": null,
-        "cr": null,
-        "cpic": null,
-        "vischk": null,
-        "convchk": null,
-        "convlp": null,
-        "cac": null,
-        "roas": null,
-        "ticket": null
-      },
-      "campanhas": [],
-      "top_anuncios": [],
-      "piores_anuncios": []
-    },
     "3d": {
-      "de": "2026-12-08",
-      "ate": "2026-12-10",
+      "de": "2026-12-09",
+      "ate": "2026-12-11",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -159,8 +159,8 @@
       "piores_anuncios": []
     },
     "7d": {
-      "de": "2026-12-04",
-      "ate": "2026-12-10",
+      "de": "2026-12-05",
+      "ate": "2026-12-11",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
@@ -208,23 +208,23 @@
       "piores_anuncios": []
     },
     "14d": {
-      "de": "2026-11-27",
-      "ate": "2026-12-10",
+      "de": "2026-11-28",
+      "ate": "2026-12-11",
       "total": {
-        "gasto": 642.9,
-        "impr": 6286.0,
-        "cliques": 100.0,
-        "pv": 76.0,
+        "gasto": 444.34,
+        "impr": 4740.0,
+        "cliques": 68.0,
+        "pv": 54.0,
         "ck": 4.0,
         "vendas": 0,
         "fat": 0.0,
-        "cpm": 102.28,
-        "ctr": 0.0159,
-        "cpc": 6.43,
-        "cpv": 8.46,
-        "cr": 0.76,
-        "cpic": 160.73,
-        "vischk": 0.0526,
+        "cpm": 93.74,
+        "ctr": 0.0143,
+        "cpc": 6.53,
+        "cpv": 8.23,
+        "cr": 0.7941,
+        "cpic": 111.09,
+        "vischk": 0.0741,
         "convchk": 0.0,
         "convlp": 0.0,
         "cac": null,
@@ -232,20 +232,20 @@
         "ticket": null
       },
       "ads": {
-        "gasto": 642.9,
-        "impr": 6286.0,
-        "cliques": 100.0,
-        "pv": 76.0,
+        "gasto": 444.34,
+        "impr": 4740.0,
+        "cliques": 68.0,
+        "pv": 54.0,
         "ck": 4.0,
         "vendas": 0,
         "fat": 0.0,
-        "cpm": 102.28,
-        "ctr": 0.0159,
-        "cpc": 6.43,
-        "cpv": 8.46,
-        "cr": 0.76,
-        "cpic": 160.73,
-        "vischk": 0.0526,
+        "cpm": 93.74,
+        "ctr": 0.0143,
+        "cpc": 6.53,
+        "cpv": 8.23,
+        "cr": 0.7941,
+        "cpic": 111.09,
+        "vischk": 0.0741,
         "convchk": 0.0,
         "convlp": 0.0,
         "cac": null,
@@ -255,20 +255,20 @@
       "campanhas": [
         {
           "nome": "MC-BF26 | E4-VEN | P1-QUENTE | CBO | 2026-11-23 |  Teste Lps",
-          "gasto": 642.9,
-          "impr": 6286.0,
-          "cliques": 100.0,
-          "pv": 76.0,
+          "gasto": 444.34,
+          "impr": 4740.0,
+          "cliques": 68.0,
+          "pv": 54.0,
           "ck": 4.0,
           "vendas": 0,
           "fat": 0.0,
-          "cpm": 102.28,
-          "ctr": 0.0159,
-          "cpc": 6.43,
-          "cpv": 8.46,
-          "cr": 0.76,
-          "cpic": 160.73,
-          "vischk": 0.0526,
+          "cpm": 93.74,
+          "ctr": 0.0143,
+          "cpc": 6.53,
+          "cpv": 8.23,
+          "cr": 0.7941,
+          "cpic": 111.09,
+          "vischk": 0.0741,
           "convchk": 0.0,
           "convlp": 0.0,
           "cac": null,
@@ -278,36 +278,36 @@
       ],
       "top_anuncios": [
         {
-          "nome": "ADS026_Ter uma opinião é fácil",
-          "gasto": 70.94,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
           "nome": "ADS028_Você consegue se lembrar dos 10 últimos vídeos que assistiu?",
-          "gasto": 44.78,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "ADS027_Se eu te perguntasse agora qual foi a coisa mais interessante",
-          "gasto": 111.31,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
-        {
-          "nome": "ADS024_O problema de ver vídeos curtos",
-          "gasto": 173.09,
+          "gasto": 35.94,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
         },
         {
           "nome": "ADS025_Você já reparou que hoje todo mundo tem opinião sobre tudo?",
-          "gasto": 242.78,
+          "gasto": 165.05,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "ADS027_Se eu te perguntasse agora qual foi a coisa mais interessante",
+          "gasto": 96.26,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "ADS024_O problema de ver vídeos curtos",
+          "gasto": 98.58,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "ADS026_Ter uma opinião é fácil",
+          "gasto": 48.52,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -316,8 +316,8 @@
       "piores_anuncios": []
     },
     "30d": {
-      "de": "2026-11-11",
-      "ate": "2026-12-10",
+      "de": "2026-11-12",
+      "ate": "2026-12-11",
       "total": {
         "gasto": 1508.31,
         "impr": 14408.0,
@@ -455,7 +455,7 @@
     },
     "mes": {
       "de": "2026-12-01",
-      "ate": "2026-12-10",
+      "ate": "2026-12-11",
       "total": {
         "gasto": 0.0,
         "impr": 0.0,
